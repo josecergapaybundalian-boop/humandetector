@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Age & Gender Detector</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script defer src="https://cdn.jsdelivr.net/npm/face-api.js"></script>
+<script defer src="script.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Human Detector</h1>
+
+    <div class="camera">
+
+        <video
+            id="video"
+            autoplay
+            muted
+            playsinline
+            width="720"
+            height="560">
+        </video>
+
+        <canvas id="overlay"></canvas>
+
+    </div>
+
+    <div class="panel">
+
+        <h2>Detection Result</h2>
+
+        <p><strong>Category:</strong>
+            <span id="category">Waiting...</span>
+        </p>
+
+        <p><strong>Gender:</strong>
+            <span id="gender">-</span>
+        </p>
+
+        <p><strong>Estimated Age:</strong>
+            <span id="age">-</span>
+        </p>
+
+        <p><strong>Confidence:</strong>
+            <span id="confidence">-</span>
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>
